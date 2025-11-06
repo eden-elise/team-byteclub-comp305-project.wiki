@@ -1,46 +1,40 @@
 # Team Charter
 
 ### GOOD
-Healthy communication 
-Involvement 
-Punctuality
+- Healthy communication 
+- Involvement 
+- Punctuality
 
 ### BAD
-No physical abuse
-Keep verbal abuse to a minimum
-Apathy
-Lone wolves
+- No physical abuse
+- Keep verbal abuse to a minimum
+- Apathy
+- Lone wolves
 
 ### Working Agreement (to be discussed in meeting)
-See meeting plan
-Planning and Milestone 
+- See meeting plan
+- Planning and Milestone 
 
-Shared Vision: 
-
+### Shared Vision: 
 To successfully complete our project and have a great time doing it. 
 
-Rules: 
-
+### Rules: 
 See above
 
-Values:  
+### Values:  
+- Respect 
+- Integrity 
+- Kindness 
+- Responsibility 
+- Collaboration and Teamwork
+- Communication
 
-* Respect 
-* Integrity 
-* Kindness 
-* Responsibility 
-* Collaboration and Teamwork
-* Communication
+### Expectations: 
+- Do assigned work on time and communicate proactively. 
 
-Expectations: 
-
-* Do assigned work on time and communicate proactively. 
-
-The Iron Triangle (Constraints):
-
-Quality: TBD
-
-* Cost: Free?
-* Scope/Features: TBD
-* Schedule: 6 Weeks
+### The Iron Triangle (Constraints):
+- Quality: Good
+- Cost: Free?
+- Scope/Features: TBD
+- Schedule: 6 Weeks
 
