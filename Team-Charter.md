@@ -5,16 +5,15 @@ Healthy communication
 Involvement 
 Punctuality
 
-BAD
+### BAD
 No physical abuse
 Keep verbal abuse to a minimum
 Apathy
 Lone wolves
 
-Working Agreement (to be discussed in meeting)
-→ See meeting plan
-→ Planning and Milestone 
-
+### Working Agreement (to be discussed in meeting)
+See meeting plan
+Planning and Milestone 
 
 Shared Vision: 
 
