@@ -9,5 +9,5 @@
 - Shreya
 
 ## Quick Links
-- Meeting notes
+- [Meeting Notes](https://github.com/eden-elise/team-biteclub-comp305-project/wiki/Meeting-Notes)
 - Research
