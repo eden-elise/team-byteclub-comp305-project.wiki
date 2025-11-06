@@ -1,4 +1,6 @@
-Team CharterGOOD
+# Team Charter
+
+### GOOD
 Healthy communication 
 Involvement 
 Punctuality
