@@ -9,4 +9,7 @@
 
 ended with: roguelike game concept
 
+# **Meeting 2 Notes:**
+### Date: 11/11/2025
+
 
