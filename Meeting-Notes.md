@@ -1,3 +1,10 @@
 # **Meeting 1 Notes:**
 ### Date: 
-* 
+* Pac Man = No go
+* Infinite run?
+* chatroom --> name: USD TownSquare
+* story about guy that sold a pixel on idea
+* with drawing board tab with colors 
+* this isn't a web component class, its about the process
+
+
