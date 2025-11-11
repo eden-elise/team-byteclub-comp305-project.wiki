@@ -1,5 +1,5 @@
 # **Meeting 1 Notes:**
-### Date: 
+### Date: 11/10/25
 * Pac Man = No go
 * Infinite run?
 * chatroom --> name: USD TownSquare
