@@ -7,4 +7,6 @@
 * with drawing board tab with colors 
 * this isn't a web component class, its about the process
 
+ended with: roguelike game concept
+
 
