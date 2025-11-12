@@ -13,9 +13,14 @@ ended with: roguelike game concept
 ### Date: 11/11/2025
 
 * decide who is working on biz stakeholder part of presentation vs tech presentation
-* decide on color pallet
+* biz -> aman, will, aman (covers plot) 
+* tech -> christian, toby, shreya (covers demo)
+* decide on color pallet(**cathedral ember pallet**)
 * decide on game, set in stone
-* decide on if we are going to have any demos
+* set order in which you go through enemies
+* decide on if we are going to have any demos --> yes toby, shreya and christian tackling this
+* using html and css to show 3 buttons to show attack defense and something else and then you 
+* brief meeting at 8:50 on thursday
 * trailer? 
 
 
