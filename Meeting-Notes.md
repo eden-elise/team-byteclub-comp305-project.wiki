@@ -12,4 +12,10 @@ ended with: roguelike game concept
 # **Meeting 2 Notes:**
 ### Date: 11/11/2025
 
+decide who is working on biz stakeholder part of presentation vs tech presentation
+decide on color pallet
+decide on game, set in stone
+decide on if we are going to have any demos
+trailer? 
+
 
