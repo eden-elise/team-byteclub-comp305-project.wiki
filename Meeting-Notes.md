@@ -23,4 +23,18 @@ ended with: roguelike game concept
 * brief meeting at 8:50 on thursday
 * trailer? 
 
+# **Meeting 3 Notes:**
+
+* set up similar to the battle scene
+* luck factor determines how good of items you find
+* how do we want the text to role out
+* aman -> sound 
+* shreya and will -> on art 
+* inventory is limits 
+* christian and toby + eden work on adventure room and demo for its use
+* star wars opening scene -> eden
+* glow on characters
+* random or placed items?
+
+
 
