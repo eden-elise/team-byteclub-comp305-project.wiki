@@ -10,4 +10,4 @@
 
 ## Quick Links
 - [Meeting Notes](https://github.com/eden-elise/team-biteclub-comp305-project/wiki/Meeting-Notes)
-- Research
+- [Research](https://github.com/eden-elise/team-byteclub-comp305-project/wiki/MiroBoard-Design)
