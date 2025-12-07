@@ -36,5 +36,14 @@ ended with: roguelike game concept
 * glow on characters
 * random or placed items?
 
+# **Meeting 4 Notes:**
+
+* Complete exploration scene
+* completely implement sound
+* completely implement art and sprites
+* implement prettier and linter
+* update star wars opening scene to gothic scroll vibe-> eden
+* glow on characters still?? 
+
 
 
