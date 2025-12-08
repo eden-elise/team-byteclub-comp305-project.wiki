@@ -49,7 +49,7 @@ ended with: roguelike game concept
 # **Meeting 5 Notes:**
 ### Date: 12/7/2025
 
-* have a release by tonight
+* have a release by **Monday Night**
 * toby and christian on infrastructure and deep stuff
 * dialogue, floor, enemy logic 
  * floors: will(1) will and eden(2), aman (4), eden(5)
