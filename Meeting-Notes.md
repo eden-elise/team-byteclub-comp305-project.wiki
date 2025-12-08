@@ -46,4 +46,27 @@ ended with: roguelike game concept
 * glow on characters still?? 
 
 
+# **Meeting 5 Notes:**
+### Date: 12/7/2025
+
+* have a release by tonight
+* toby and christian on infrastructure and deep stuff
+* dialogue, floor, enemy logic 
+ * floors: will(1) will and eden(2), aman (4), eden(5)
+* docs -> rooms and room building guide.md explains how that works(use help of llm)
+* postponing items
+
+* e2e 
+* pixel testing (shreya) 
+* written test plan 
+* Written test plan easy for outsider to follow 
+* readme
+* code review to look like it is written by one person
+* put style guide somewhere in repo
+* Build Docs found (live in wiki?)
+ * Verified by small change, 1 press deploy
+* user docs
+* semver for releases
+* DoD somewhere (read me? wiki?)
+* rename issues with user stories (shreya) 
 
